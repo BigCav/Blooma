@@ -26,7 +26,7 @@
     {
       "@type": "Question",
       "name": "Is Blooma cheaper than Fresha?",
-      "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Blooma's Solo plan is $24/month flat versus Fresha's $44.95 + GST, and Blooma's in-person card processing (1.79% + $0.20) undercuts Fresha's (2.49% + $0.30). Fresha also adds a one-time 20% commission (minimum $7) on new clients who book through its marketplace, which Blooma doesn't charge." }
+      "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Blooma's Solo plan is $24/month flat versus Fresha's $44.95 + GST, and Blooma's standard card processing (2.09% + $0.20) undercuts Fresha's (2.49% + $0.30). Fresha also adds a one-time 20% commission (minimum $7) on new clients who book through its marketplace, which Blooma doesn't charge." }
     },
     {
       "@type": "Question",
@@ -252,9 +252,9 @@
             <tr><td>Solo stylist, from</td><td class="blooma-col">$24 / month flat</td><td>$44.95 + GST / month</td></tr>
             <tr><td>Team, per stylist</td><td class="blooma-col">$19 / stylist / month</td><td>$29.95 + GST / stylist / month</td></tr>
             <tr><td>Marketplace commission</td><td class="blooma-col">None</td><td>20% (minimum $7) one-time fee on new clients found via the marketplace</td></tr>
-            <tr><td>In-person payments</td><td class="blooma-col">1.79% + $0.20 per transaction</td><td>2.49% + $0.30 per transaction</td></tr>
-            <tr><td>Online payments</td><td class="blooma-col">2.49% + $0.30 per transaction</td><td>2.49% + $0.30 per transaction</td></tr>
-            <tr><td>Tap to pay</td><td class="blooma-col">Free</td><td>$0.20 per transaction</td></tr>
+            <tr><td>In-person payments</td><td class="blooma-col">2.09% + $0.20 per transaction</td><td>2.49% + $0.30 per transaction</td></tr>
+            <tr><td>Online payments</td><td class="blooma-col">2.09% + $0.20 per transaction</td><td>2.49% + $0.30 per transaction</td></tr>
+            <tr><td>Tap to pay (payWave)</td><td class="blooma-col">2.59% + $0.20 per transaction</td><td>$0.20 per transaction</td></tr>
             <tr><td>SMS notifications</td><td class="blooma-col">$0.11 per SMS (60/month included)</td><td>$0.18 per SMS (20/month included)</td></tr>
             <tr><td>Contract</td><td class="blooma-col">Month-to-month, cancel any time</td><td>Month-to-month, cancel any time</td></tr>
           </tbody>
@@ -364,7 +364,7 @@
           <div class="amt" id="calcSavingsAmt">$0/month saved with Blooma</div>
           <div class="sub" id="calcSavingsSub">$0/year</div>
         </div>
-        <p class="calc-note">Estimate only, based on the publicly listed pricing in the tables above (Fresha plan prices include GST; Blooma's first 60 SMS/month and Fresha's first 20 SMS/month are treated as included). Actual costs depend on your real transaction mix and any plan-specific terms. Confirm current pricing directly with each provider.</p>
+        <p class="calc-note">Estimate only, based on the publicly listed pricing in the tables above (Fresha plan prices include GST; Blooma's first 60 SMS/month and Fresha's first 20 SMS/month are treated as included). Blooma's in-person figure uses the 2.09% + $0.20 card rate; payWave (tap) payments are 2.59% + $0.20. Actual costs depend on your real transaction mix and any plan-specific terms. Confirm current pricing directly with each provider.</p>
       </div>
     </div>
   </section>
@@ -436,6 +436,7 @@
           <a class="btn btn-primary" style="width:100%;" href="/business-auth">Start free trial</a>
         </div>
       </div>
+      <p style="text-align:center;font-size:14px;color:#4A4359;max-width:760px;margin:22px auto 0;line-height:1.6;"><strong>Card payments:</strong> 2.09% + 20c per transaction, or 2.59% + 20c for payWave (tap) payments. Solo is for one stylist; Team pricing applies once you have 2 or more staff.</p>
     </div>
   </section>
 
@@ -448,7 +449,7 @@
       <div class="faq">
         <div class="faq-item">
           <button type="button" class="faq-summary" aria-expanded="false">Is Blooma cheaper than Fresha?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
-          <div class="faq-answer"><div class="faq-answer-inner"><p>In most cases, yes. Blooma's Solo plan is $24/month flat versus Fresha's $44.95 + GST, and Blooma's in-person card processing (1.79% + $0.20) undercuts Fresha's (2.49% + $0.30). Fresha also adds a one-time 20% commission (minimum $7) on new clients who book through its marketplace, which Blooma doesn't charge.</p></div></div>
+          <div class="faq-answer"><div class="faq-answer-inner"><p>In most cases, yes. Blooma's Solo plan is $24/month flat versus Fresha's $44.95 + GST, and Blooma's standard card processing (2.09% + $0.20) undercuts Fresha's (2.49% + $0.30). Fresha also adds a one-time 20% commission (minimum $7) on new clients who book through its marketplace, which Blooma doesn't charge.</p></div></div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-summary" aria-expanded="false">Can I move my services and staff from Fresha to Blooma?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
@@ -510,8 +511,8 @@
 
 <script>
 (function(){
-  var BLOOMA_ONLINE_PCT=0.0249, BLOOMA_ONLINE_FLAT=0.30;
-  var BLOOMA_INPERSON_PCT=0.0179, BLOOMA_INPERSON_FLAT=0.20;
+  var BLOOMA_ONLINE_PCT=0.0209, BLOOMA_ONLINE_FLAT=0.20;
+  var BLOOMA_INPERSON_PCT=0.0209, BLOOMA_INPERSON_FLAT=0.20;
   var FRESHA_PCT=0.0249, FRESHA_FLAT=0.30;
   var BLOOMA_SMS=0.11, BLOOMA_SMS_INCLUDED=60, FRESHA_SMS=0.18, FRESHA_SMS_INCLUDED=20;
   var GST=1.15;

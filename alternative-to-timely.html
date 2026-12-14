@@ -244,9 +244,9 @@
             <tr><td>Pricing model</td><td class="blooma-col">Flat solo price, then simple per-stylist team pricing</td><td>Tiered plans, priced per bookable staff member</td></tr>
             <tr><td>Solo stylist, from</td><td class="blooma-col">$24 NZD / month flat</td><td>From ~$42 NZD / month + GST (cheapest tier)</td></tr>
             <tr><td>Team of 5 stylists, from</td><td class="blooma-col">$19 x 5 = $95 NZD / month</td><td>~$210 NZD / month + GST on the cheapest tier</td></tr>
-            <tr><td>In-person payments</td><td class="blooma-col">1.79% + $0.20 per transaction</td><td>2.49% + $0.05 per transaction, plus terminal cost</td></tr>
-            <tr><td>Online payments</td><td class="blooma-col">2.49% + $0.30 per transaction</td><td>2.90% + $0.30 per transaction</td></tr>
-            <tr><td>Tap to pay</td><td class="blooma-col">Free</td><td>Included in the in-person rate, no terminal needed</td></tr>
+            <tr><td>In-person payments</td><td class="blooma-col">2.09% + $0.20 per transaction</td><td>2.49% + $0.05 per transaction, plus terminal cost</td></tr>
+            <tr><td>Online payments</td><td class="blooma-col">2.09% + $0.20 per transaction</td><td>2.90% + $0.30 per transaction</td></tr>
+            <tr><td>Tap to pay (payWave)</td><td class="blooma-col">2.59% + $0.20 per transaction</td><td>Included in the in-person rate, no terminal needed</td></tr>
             <tr><td>SMS notifications</td><td class="blooma-col">$0.11 per SMS (60/month included)</td><td>$0.15 per SMS (100/month included on Build)</td></tr>
             <tr><td>Currency</td><td class="blooma-col">Priced in NZD</td><td>Priced in NZD</td></tr>
             <tr><td>Contract</td><td class="blooma-col">Month-to-month, cancel any time</td><td>Month-to-month, cancel any time</td></tr>
@@ -336,7 +336,7 @@
           <div class="amt" id="calcSavingsAmt">$0/month saved with Blooma</div>
           <div class="sub" id="calcSavingsSub">$0/year</div>
         </div>
-        <p class="calc-note">Estimate only, based on the publicly listed pricing in the table above (Timely plan price includes GST; Blooma's first 60 SMS/month and Timely's first 100 SMS/month on the Build plan are treated as included). Actual costs depend on your real transaction mix and any plan-specific terms. Confirm current pricing directly with each provider.</p>
+        <p class="calc-note">Estimate only, based on the publicly listed pricing in the table above (Timely plan price includes GST; Blooma's first 60 SMS/month and Timely's first 100 SMS/month on the Build plan are treated as included). Blooma's in-person figure uses the 2.09% + $0.20 card rate; payWave (tap) payments are 2.59% + $0.20. Actual costs depend on your real transaction mix and any plan-specific terms. Confirm current pricing directly with each provider.</p>
       </div>
     </div>
   </section>
@@ -398,6 +398,7 @@
           <a class="btn btn-primary" style="width:100%;" href="/business-auth">Start free trial</a>
         </div>
       </div>
+      <p style="text-align:center;font-size:14px;color:#4A4359;max-width:760px;margin:22px auto 0;line-height:1.6;"><strong>Card payments:</strong> 2.09% + 20c per transaction, or 2.59% + 20c for payWave (tap) payments. Solo is for one stylist; Team pricing applies once you have 2 or more staff.</p>
     </div>
   </section>
 
@@ -472,8 +473,8 @@
 
 <script>
 (function(){
-  var BLOOMA_ONLINE_PCT=0.0249, BLOOMA_ONLINE_FLAT=0.30;
-  var BLOOMA_INPERSON_PCT=0.0179, BLOOMA_INPERSON_FLAT=0.20;
+  var BLOOMA_ONLINE_PCT=0.0209, BLOOMA_ONLINE_FLAT=0.20;
+  var BLOOMA_INPERSON_PCT=0.0209, BLOOMA_INPERSON_FLAT=0.20;
   var TIMELY_INPERSON_PCT=0.0249, TIMELY_INPERSON_FLAT=0.05;
   var TIMELY_ONLINE_PCT=0.029, TIMELY_ONLINE_FLAT=0.30;
   var BLOOMA_SMS=0.11, BLOOMA_SMS_INCLUDED=60, TIMELY_SMS=0.15, TIMELY_SMS_INCLUDED=100;
