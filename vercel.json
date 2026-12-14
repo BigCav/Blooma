@@ -139,5 +139,61 @@
       "source": "/:slug",
       "destination": "/explore?venue=:slug"
     }
+  ],
+  "headers": [
+    {
+      "source": "/(admin|activity|addons|booking|bookings|calendar|checkin|checkout|client|clients|customer-checkout|customer-login-register-supabase|gift-cards|loyalty|messages|new-booking|payments|platform-admin|profile|refer-earn|reports|salon-admin-v3-24-supabase|salon-onboarding-supabase|services|settings|support|team|team-chat|team-member|blooma-confirmation-email-template|business-auth|login|signup)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/venue/admin/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/venue/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/venue/:slug/checkout",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/book-now/:slug",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
   ]
 }

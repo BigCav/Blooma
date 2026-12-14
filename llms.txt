@@ -1,0 +1,27 @@
+# Blooma
+
+> Blooma is booking and business management software built for hair salons, barbers, beauty studios, spas and other wellness venues in New Zealand. Venues run their calendar, staff, payments, clients, gift cards and loyalty from one dashboard, and get a free listing in Blooma's local marketplace so new customers can find and book them directly.
+
+Key facts:
+
+- Made in New Zealand for New Zealand venues. Works the same way in every NZ city, including Hamilton and Auckland.
+- Online booking 24/7 from a browser link. Clients don't need an app.
+- Features: online booking and calendar, staff and team scheduling, payments and checkout, gift cards and packages, loyalty, client and team messaging, reports.
+- Month-to-month subscription with no lock-in contract. 7-day free trial, no credit card needed to start.
+- No commission on bookings from new clients who find a venue through the Blooma marketplace.
+- Free help moving services, pricing, staff hours and client lists across from Fresha, Timely or another system.
+- Most venues are set up in about 10 minutes.
+- Current plans and prices are listed on the home page.
+- Contact: hello@blooma.co.nz
+
+## For venues
+
+- [Blooma for salons, spas and barbers](https://blooma.co.nz/): Overview, features, pricing and FAQ
+- [Salon and spa booking software for Hamilton](https://blooma.co.nz/salon-software-hamilton): Blooma for Hamilton and Waikato venues
+- [Salon and spa booking software for Auckland](https://blooma.co.nz/salon-software-auckland): Blooma for Auckland venues
+- [Blooma vs Fresha](https://blooma.co.nz/alternative-to-fresha): How Blooma compares with Fresha for NZ salons
+- [Blooma vs Timely](https://blooma.co.nz/alternative-to-timely): How Blooma compares with Timely for NZ salons
+
+## For customers
+
+- [Book hair, beauty and wellness appointments](https://blooma.co.nz/explore): Find and book local venues listed on Blooma
