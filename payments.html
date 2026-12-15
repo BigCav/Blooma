@@ -735,7 +735,7 @@
      Every "transaction" here is a real completed booking, priced at its own
      total + tip_amount, with the real payment_method recorded at checkout
      (see checkout.html's txAccept -> admin_update_booking_status). Card
-     transactions carry a processing fee (1.79% + $0.20); cash does not.
+     transactions carry a processing fee (2.09% + $0.20, or 2.59% + $0.20 for payWave); cash does not.
      Online deposits (Windcave, see api/windcave.js)
      are tracked separately via the payout panel above, not in this table.
   --------------------------------------------------- */
